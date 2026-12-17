@@ -42,3 +42,8 @@ there is nothing to download.
 
 The signals are synthetic. Real EEG (for example the TUH or CHB-MIT corpora) would be the next step, along with
 attention maps taken from inside the kernel rather than the patch-similarity maps shown here.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
